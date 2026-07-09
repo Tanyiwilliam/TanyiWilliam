@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="./images/github-banner.png" alt="William Njock Tanyi IAM Banner" width="100%">
+  <img src="./<img width="1536" height="1024" alt="github-banner png" src="https://github.com/user-attachments/assets/b5b50a72-8a76-48e2-aa2f-43eed5cd0b7c" />
+" alt="William Njock Tanyi IAM Banner" width="100%">
 </p>
 # Hi, I'm William Njock Tanyi 👋
 
