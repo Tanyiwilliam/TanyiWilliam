@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./github-banner.png" alt="William Njock Tanyi IAM Banner" width="100%">
+</p>
+
 # Hi, I'm William Njock Tanyi 👋
 
 ## Identity & Access Management (IAM) | Cybersecurity | Microsoft Entra ID | Active Directory
