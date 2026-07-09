@@ -77,8 +77,3 @@ Coming soon...
 
 Thanks for visiting my GitHub profile!
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tanyiwilliam&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanyiwilliam&layout=compact&theme=github_dark)
