@@ -19,17 +19,23 @@ I'm building hands-on projects to strengthen my skills in:
 
 ---
 
-## 🛠 Technologies
+## 🛠 Tech Stack
 
-- Microsoft Entra ID
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=azure,powershell,windows,git,github,vscode" />
+</p>
+
+### Identity & Access Management
+
+- Microsoft Entra ID (Azure AD)
 - Active Directory
-- Microsoft Azure
-- Windows Server
+- Microsoft 365 Administration
+- Azure
 - PowerShell
-- Microsoft 365
-- Git & GitHub
-- Jira
-- ServiceNow (Learning)
+- Windows Server
+- RBAC
+- MFA
+- Identity Lifecycle Management
 
 ---
 
