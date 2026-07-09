@@ -24,6 +24,22 @@ I'm building hands-on projects to strengthen my skills in:
 <p align="left">
   <img src="https://skillicons.dev/icons?i=azure,powershell,windows,git,github,vscode" />
 </p>
+## 📜 Certifications
+
+- ✅ CompTIA Security+
+- ✅ Professional Scrum Master I (PSM I)
+- ✅ Google AI Essentials
+- 🚀 Microsoft SC-300
+- 🚀 ServiceNow CSA (Learning)
+
+- ## 🌱 What I'm Working On
+
+- Building enterprise IAM projects
+- Microsoft Entra ID Administration
+- Active Directory Administration
+- PowerShell automation
+- Azure identity management
+- Creating a professional IAM GitHub portfolio
 
 ### Identity & Access Management
 
@@ -60,3 +76,9 @@ Coming soon...
 - Email: Williamnjock64@gmail.com
 
 Thanks for visiting my GitHub profile!
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tanyiwilliam&show_icons=true&theme=github_dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanyiwilliam&layout=compact&theme=github_dark)
